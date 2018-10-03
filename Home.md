@@ -23,3 +23,10 @@ The _**Sprinkler-Chain**_ communicates using the **"Python Flask Framework"** **
 A decentralized peer to peer exchange platform that is secure, anonymous, censorship-resistant, robust and fast. The SprinklerX platform provides the user with an informative,simple, fast, easy to use, and secure GUI (graphical user interface).
 
 Development of _**SprinklerX**_ is done always with a security driven conscious where transmitted packets are obfuscated and sensitive material is encrypted using public key cryptography.
+
+***
+### Whitepaper Coming Soon!!
+STAND BY
+***
+
+
